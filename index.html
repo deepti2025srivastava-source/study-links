@@ -1,297 +1,268 @@
-<!DOCTYPE html><html class="light" lang="en"><head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
-<title>Molecular Journeys by Deepti | StudyLink</title>
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>StudyLink | Home</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            "colors": {
-                    "primary": "#004ac6",
-                    "on-secondary-fixed": "#002109",
-                    "on-tertiary-fixed-variant": "#2f2ebe",
-                    "background": "#f7f9fb",
-                    "on-tertiary-container": "#f1eeff",
-                    "outline": "#737686",
-                    "inverse-on-surface": "#eff1f3",
-                    "surface-container": "#eceef0",
-                    "secondary-fixed": "#7ffc97",
-                    "on-primary-fixed": "#00174b",
-                    "tertiary-fixed": "#e1e0ff",
-                    "primary-container": "#2563eb",
-                    "primary-fixed-dim": "#b4c5ff",
-                    "surface-bright": "#f7f9fb",
-                    "outline-variant": "#c3c6d7",
-                    "on-background": "#191c1e",
-                    "surface": "#f7f9fb",
-                    "on-tertiary-fixed": "#07006c",
-                    "on-surface-variant": "#434655",
-                    "on-primary": "#ffffff",
-                    "on-error": "#ffffff",
-                    "inverse-surface": "#2d3133",
-                    "on-surface": "#191c1e",
-                    "on-primary-fixed-variant": "#003ea8",
-                    "inverse-primary": "#b4c5ff",
-                    "tertiary-fixed-dim": "#c0c1ff",
-                    "surface-container-lowest": "#ffffff",
-                    "on-secondary": "#ffffff",
-                    "secondary-container": "#7cf994",
-                    "error": "#ba1a1a",
-                    "surface-container-highest": "#e0e3e5",
-                    "secondary-fixed-dim": "#62df7d",
-                    "secondary": "#006e2d",
-                    "tertiary": "#3e3fcc",
-                    "error-container": "#ffdad6",
-                    "surface-tint": "#0053db",
-                    "tertiary-container": "#585be6",
-                    "on-secondary-fixed-variant": "#005320",
-                    "on-secondary-container": "#007230",
-                    "surface-container-low": "#f2f4f6",
-                    "surface-dim": "#d8dadc",
-                    "on-primary-container": "#eeefff",
-                    "surface-container-high": "#e6e8ea",
-                    "surface-variant": "#e0e3e5",
-                    "primary-fixed": "#dbe1ff",
-                    "on-error-container": "#93000a",
-                    "on-tertiary": "#ffffff"
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#c0c1ff",
+                        "on-background": "#191c1e",
+                        "secondary-container": "#7cf994",
+                        "surface-variant": "#e0e3e5",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "surface-container-low": "#f2f4f6",
+                        "outline-variant": "#c3c6d7",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#2f2ebe",
+                        "inverse-primary": "#b4c5ff",
+                        "tertiary-fixed": "#e1e0ff",
+                        "surface-container": "#eceef0",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#d8dadc",
+                        "on-secondary-container": "#007230",
+                        "secondary-fixed-dim": "#62df7d",
+                        "on-surface-variant": "#434655",
+                        "primary-fixed": "#dbe1ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#e6e8ea",
+                        "surface": "#f7f9fb",
+                        "on-surface": "#191c1e",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#7ffc97",
+                        "on-secondary-fixed-variant": "#005320",
+                        "on-primary-fixed": "#00174b",
+                        "on-primary-container": "#eeefff",
+                        "secondary": "#006e2d",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#f1eeff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#07006c",
+                        "outline": "#737686",
+                        "tertiary-container": "#585be6",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#f7f9fb",
+                        "tertiary": "#3e3fcc",
+                        "on-secondary-fixed": "#002109",
+                        "inverse-on-surface": "#eff1f3",
+                        "primary-container": "#2563eb",
+                        "inverse-surface": "#2d3133",
+                        "surface-container-highest": "#e0e3e5",
+                        "background": "#f7f9fb",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#0053db",
+                        "primary": "#004ac6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "margin-desktop": "48px",
+                        "gutter": "24px",
+                        "section-gap": "80px",
+                        "stack-lg": "32px",
+                        "container-max": "1280px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "caption": ["Inter"],
+                        "headline-xl-mobile": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "headline-xl-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "headline-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
             },
-            "borderRadius": {
-                    "DEFAULT": "0.25rem",
-                    "lg": "0.5rem",
-                    "xl": "0.75rem",
-                    "full": "9999px"
-            },
-            "spacing": {
-                    "margin-mobile": "20px",
-                    "gutter": "24px",
-                    "stack-sm": "8px",
-                    "stack-md": "16px",
-                    "section-gap": "80px",
-                    "container-max": "1280px",
-                    "stack-lg": "32px",
-                    "margin-desktop": "48px"
-            },
-            "fontFamily": {
-                    "label-md": ["Inter"],
-                    "headline-md": ["Inter"],
-                    "headline-xl-mobile": ["Inter"],
-                    "headline-lg": ["Inter"],
-                    "body-lg": ["Inter"],
-                    "headline-xl": ["Inter"],
-                    "body-md": ["Inter"],
-                    "caption": ["Inter"]
-            },
-            "fontSize": {
-                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
-                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
-                    "headline-xl-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
-                    "headline-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
-                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
-                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
-                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
-                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
-            }
-          },
-        },
-      }
+        }
     </script>
 <style>
-        body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
-        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
-        .no-scrollbar::-webkit-scrollbar { display: none; }
-        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-        .active-scale:active { transform: scale(0.95); transition: transform 100ms; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f7f9fb;
+            color: #191c1e;
+        }
+        .bento-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .bento-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        .key-takeaway-border {
+            border-left: 4px solid #004ac6;
+            background-color: #eff6ff;
+        }
     </style>
-</head>
-<body class="bg-background text-on-background min-h-screen pb-24">
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md overflow-x-hidden">
 <!-- TopAppBar -->
-<header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant">
-<div class="flex justify-between items-center h-16 px-margin-mobile w-full max-w-container-max mx-auto">
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-primary" data-icon="school">school</span>
-<span class="font-headline-md text-headline-md font-bold text-primary">StudyLink</span>
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-on-background border-b border-outline-variant dark:border-outline flex items-center justify-between px-margin-mobile h-16 w-full flat no shadows">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low dark:hover:bg-surface-variant transition-colors p-2 rounded-full active:scale-95 duration-150">
+                menu
+            </button>
+<h1 class="font-headline-md text-headline-md font-extrabold text-primary dark:text-primary-fixed-dim">StudyLink</h1>
 </div>
-<button class="flex items-center gap-1 text-primary active-scale">
-<span class="material-symbols-outlined text-[20px]" data-icon="arrow_back">arrow_back</span>
-<span class="font-label-md text-label-md">Back to Notes</span>
-</button>
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant overflow-hidden cursor-pointer active:scale-95 duration-150">
+<img class="w-full h-full object-cover" data-alt="A professional student profile avatar. A close-up shot of a diverse young adult student wearing professional yet academic attire, smiling warmly against a soft-focus library background. The lighting is bright and natural, maintaining a clean, high-utility academic aesthetic consistent with a modern educational platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClC0G9JniMpEOLjm6QuPT_rfsZBWjv9nw3kwhqQJCCR_Pq-dexNj7QBb_LfvpkfkPc_uuk9Y99l80hhPstpTixCNU-Ye-OYAgcHJuP3AiHhBDCXJFsZq8lGQOV5hIinXi2RdkP3MQV8rXawyrgSqoiALCANB2Z0KbFT2cgRAdui_byahtGiGyq8H-hzT2nm2ZoY13RIwSepGHXizv9fb-Hn4A8ajy41hUG2jvMhbPNLKjUmFE8k8p4aN_qOVsx8hRfL7MSdhjv96Y"/>
 </div>
 </header>
-<main class="pt-16">
+<main class="pt-24 pb-16 px-margin-mobile max-w-container-max mx-auto">
 <!-- Hero Section -->
-<section class="relative w-full aspect-[4/3] overflow-hidden">
-<div class="absolute inset-0 z-0" data-alt="A cinematic, high-definition digital illustration of scientific laboratory glassware. Transparent Erlenmeyer flasks and glass beakers are filled with glowing neon blue and emerald green liquids, with subtle bubbles rising to the surface. The background is a dark, sophisticated laboratory setting with soft bokeh lights. The lighting is focused on the chemical reaction, creating a clean, modern, and academic atmosphere following a professional light-mode aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDLP8y-DH_cp5NXe-gHhKqjReKgAu_k2X2k-1jMcdXqTKG0o9WtF4RnYKaZaRdDKEoz7xVEfddR46Xqq9i8pKYjgvmbGxNZBL9aCBVr9qWlXaayEFx6CIjyvrdK-Q6DdtMOg-sERG_ZL54eE09dETbkZISKtZfG25lttSvRWq-pt4e9znK_c-k1HIYWJHpGDr2FIxd68Gq3wbcBKc1iO8IaIM0XP5Cf1uAAhUpP6WjwrAGGzsvUU_QE99V3fDY-axTz5mxLRbRnXLI')"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
-<div class="absolute bottom-0 left-0 p-margin-mobile">
-<h1 class="font-headline-xl-mobile text-headline-xl-mobile text-on-surface">Molecular Journeys by Deepti</h1>
-<p class="font-label-md text-label-md text-primary mt-2 flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]" data-icon="science">science</span>
-                    Level 101 • Introductory Science
+<section class="mb-section-gap text-center md:text-left flex flex-col items-center md:items-start">
+<div class="w-full max-w-[720px]">
+<h2 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-background mb-stack-sm">
+                    Welcome to StudyLink
+                </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg">
+                    Choose a module to begin your journey. Explore structured pathways designed for deep comprehension and academic excellence.
                 </p>
 </div>
 </section>
-<!-- Introduction -->
-<section class="px-margin-mobile py-stack-lg">
-<div class="max-w-[720px] mx-auto">
-<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
-                    Chemistry is the central science—the study of <span class="font-bold text-primary">matter</span> and the changes it undergoes. From the air we breathe to the screens we touch, every interaction involves chemical processes.
-                </p>
+<!-- Module Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-section-gap">
+<!-- Module 1: Chemistry -->
+<a class="bento-card group flex flex-col bg-surface-container-lowest border border-outline-variant rounded-xl p-stack-lg overflow-hidden h-full" href="chemistry.html">
+<div class="w-14 h-14 rounded-lg bg-primary-fixed flex items-center justify-center mb-stack-md group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-on-primary-fixed group-hover:text-on-primary transition-colors text-[32px]">science</span>
 </div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Molecular Journeys</h3>
+<p class="font-caption text-caption text-on-surface-variant mb-stack-md flex-grow">
+                    Explore the building blocks of matter and the fascinating world of Chemistry Fundamentals.
+                </p>
+<div class="flex items-center text-primary font-label-md text-label-md group-hover:underline">
+                    Open Module
+                    <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</div>
+</a>
+<!-- Module 2: Water Cycle -->
+<a class="bento-card group flex flex-col bg-surface-container-lowest border border-outline-variant rounded-xl p-stack-lg overflow-hidden h-full" href="water-cycle.html">
+<div class="w-14 h-14 rounded-lg bg-secondary-fixed flex items-center justify-center mb-stack-md group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-secondary-fixed group-hover:text-on-secondary transition-colors text-[32px]">water_drop</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">The Water Cycle</h3>
+<p class="font-caption text-caption text-on-surface-variant mb-stack-md flex-grow">
+                    Understand the continuous movement of water on, above, and below the surface of the Earth.
+                </p>
+<div class="flex items-center text-primary font-label-md text-label-md group-hover:underline">
+                    Open Module
+                    <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</div>
+</a>
+<!-- Module 3: History -->
+<a class="bento-card group flex flex-col bg-surface-container-lowest border border-outline-variant rounded-xl p-stack-lg overflow-hidden h-full" href="colosseum.html">
+<div class="w-14 h-14 rounded-lg bg-tertiary-fixed flex items-center justify-center mb-stack-md group-hover:bg-tertiary transition-colors">
+<span class="material-symbols-outlined text-on-tertiary-fixed group-hover:text-on-tertiary transition-colors text-[32px]">account_balance</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Roman Colosseum</h3>
+<p class="font-caption text-caption text-on-surface-variant mb-stack-md flex-grow">
+                    Step back in time to explore the engineering marvels and historical significance of ancient Rome.
+                </p>
+<div class="flex items-center text-primary font-label-md text-label-md group-hover:underline">
+                    Open Module
+                    <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</div>
+</a>
+<!-- Module 4: Physics -->
+<a class="bento-card group flex flex-col bg-surface-container-lowest border border-outline-variant rounded-xl p-stack-lg overflow-hidden h-full" href="quantum.html">
+<div class="w-14 h-14 rounded-lg bg-primary-fixed flex items-center justify-center mb-stack-md group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-on-primary-fixed group-hover:text-on-primary transition-colors text-[32px]">auto_awesome</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Quantum Basics</h3>
+<p class="font-caption text-caption text-on-surface-variant mb-stack-md flex-grow">
+                    Dive into the mysterious and groundbreaking principles that govern the subatomic world.
+                </p>
+<div class="flex items-center text-primary font-label-md text-label-md group-hover:underline">
+                    Open Module
+                    <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</div>
+</a>
 </section>
-<!-- Core Concept: Periodic Table -->
-<section class="px-margin-mobile py-stack-md">
-<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-stack-md">
-<div class="flex items-center gap-3 mb-stack-sm">
-<div class="p-2 bg-primary-container/10 rounded-lg">
-<span class="material-symbols-outlined text-primary" data-icon="grid_view">grid_view</span>
-</div>
-<h2 class="font-headline-md text-headline-md">The Periodic Table</h2>
-</div>
-<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
-                    An organized map of all known elements, categorizing them by atomic number and chemical properties. It is the ultimate "cheat sheet" for understanding the universe.
-                </p>
-<!-- Fun Fact Box (Custom Component) -->
-<div class="bg-secondary-container/10 border-l-4 border-secondary p-stack-md rounded-r-lg">
-<div class="flex items-center gap-2 mb-1">
-<span class="material-symbols-outlined text-secondary text-[20px]" data-icon="lightbulb">lightbulb</span>
-<span class="font-label-md text-label-md text-on-secondary-container uppercase tracking-wider">Fun Fact</span>
-</div>
+<!-- Quick Tips / Anchor Box -->
+<section class="max-w-[720px] mx-auto md:mx-0">
+<div class="key-takeaway-border p-stack-md rounded-r-lg mb-stack-lg">
+<h4 class="font-label-md text-label-md text-primary uppercase mb-stack-sm">Pro Tip</h4>
 <p class="font-body-md text-body-md text-on-surface">
-                        Elements are the fundamental building blocks of everything. Your body is composed of about <span class="font-bold">7 octillion</span> atoms!
-                    </p>
-</div>
-</div>
-</section>
-<!-- Major Contributors -->
-<section class="py-stack-lg">
-<div class="px-margin-mobile mb-stack-md">
-<h2 class="font-headline-md text-headline-md">Major Contributors</h2>
-<p class="font-caption text-caption text-on-surface-variant">The minds that shaped modern science</p>
-</div>
-<div class="flex overflow-x-auto no-scrollbar gap-4 px-margin-mobile snap-x">
-<!-- Lavoisier -->
-<div class="flex-none w-64 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden snap-start">
-<div class="h-32 bg-cover bg-center" data-alt="A professional portrait illustration of Antoine Lavoisier in an 18th-century scientific setting. He is surrounded by antique scales and chemical apparatus. The art style is a clean, modern digital painting with a bright, academic color palette. Soft natural light illuminates the scene, emphasizing a sense of historical significance and intellectual rigor." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDF_3JzjlNhlAdh6xeYg4aF6E5B7J59csw55bIpe5Ho4MzMn-8QrT9xl1nSCuMRjo9NDXZJwGk1i98TTuNKQg8ge3OWEj55au8Z5KXNm9YMVRVViH_6b9Q8ngiHgs4ZSsnXVrkXNpXzESnLal5FQisRz2h6uSw5lxaVSWgQAwz_Z8xmSph9doXOcK2Q-1iG1qmlaStiaxBuaE3xriy5PtD0Qbztof7sCN9VM0usX5Zw3iSqA_cBtf3_3_hO_FI6DQ7xEO6BoSM2LAE')"></div>
-<div class="p-stack-md">
-<h3 class="font-label-md text-label-md text-on-surface">Antoine Lavoisier</h3>
-<p class="font-caption text-caption text-on-surface-variant mt-1">The Father of Modern Chemistry</p>
-</div>
-</div>
-<!-- Marie Curie -->
-<div class="flex-none w-64 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden snap-start">
-<div class="h-32 bg-cover bg-center" data-alt="A detailed digital portrait of Marie Curie in her laboratory. She is working with glass test tubes that emit a faint, ethereal blue glow. The atmosphere is studious and focused, with a bright, high-key lighting setup typical of a clean educational UI. The style is professional, featuring a palette of whites, cool grays, and soft blues." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBiKA98Ut-2EJLSL2VBrDDB-0b1v34yj5-uN6il_ZlBn7SIwvfKGtLqa-FIomv64Us5B5N10ydAX65Stwy_D5CVZpmCoKWEmnnSVBg2di1YSBigUBAV1UR7A8EJd7Mpgr_l1l8907A_PulrCQFVmslJber3OJpuVAjba3kvAA6SaA9pyvnN5Jpqcs_JilmJ1rnLd4befyU7M6MSpHWrZJOJmLHNnZ8zV4yE7SHx5GnSn1T50-zF6jGCLHNWwUJXYhLI8xLDWSeJhlg')"></div>
-<div class="p-stack-md">
-<h3 class="font-label-md text-label-md text-on-surface">Marie Curie</h3>
-<p class="font-caption text-caption text-on-surface-variant mt-1">Radioactivity &amp; New Elements</p>
-</div>
-</div>
-<!-- Mendeleev -->
-<div class="flex-none w-64 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden snap-start">
-<div class="h-32 bg-cover bg-center" data-alt="An illustrative depiction of Dmitri Mendeleev organizing handwritten cards of elements into a grid. The setting is a cozy, light-filled 19th-century study with parchment papers and wooden desks. The visual style is clean and instructional, with a modern corporate aesthetic that uses a bright, balanced color scheme suitable for an educational platform." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAuOfa_Mx2NfMx1SGT-9pR6RTmr9C1OiMQ2lx2H6HekYrtTIJSRCy1SZYCqFE4Ytvj_KSJUS1pDScTrxj02UkRLI1BwY_F9hXkjqI8Bz7pm_X6eZLzKJ4LewABPTOJnEn2vEdTG4jShNkq12xjFzJrd3Pu8VTKseY101zRyKHPBZMMrP3qqBVppkYPsyUNd_2ZQhstZcy-VcVdubTyAqCO2QAwLXBJK731yCtD5CcUXJ0qcJLXsKcmwwBFmVMWd6I3k40HnTzeq0To')"></div>
-<div class="p-stack-md">
-<h3 class="font-label-md text-label-md text-on-surface">Dmitri Mendeleev</h3>
-<p class="font-caption text-caption text-on-surface-variant mt-1">The Periodic Table Architect</p>
-</div>
-</div>
+                    Use the navigation menu to track your progress across different modules. Consistent study sessions lead to better long-term retention.
+                </p>
 </div>
 </section>
-<!-- Chemistry Trivia -->
-<section class="px-margin-mobile py-stack-md">
-<h2 class="font-headline-md text-headline-md mb-stack-md">Chemistry Trivia</h2>
-<div class="space-y-stack-sm">
-<button class="w-full flex items-center justify-between p-stack-md bg-surface border border-outline-variant rounded-lg active-scale" onclick="this.nextElementSibling.classList.toggle('hidden')">
-<span class="font-label-md text-label-md">The Missing Letter</span>
-<span class="material-symbols-outlined text-outline" data-icon="expand_more">expand_more</span>
-</button>
-<div class="hidden p-stack-md bg-surface-container text-on-surface-variant font-body-md rounded-lg animate-in fade-in duration-300">
-                    The only letter not in the periodic table is <span class="font-bold text-primary">J</span>.
-                </div>
-<button class="w-full flex items-center justify-between p-stack-md bg-surface border border-outline-variant rounded-lg active-scale" onclick="this.nextElementSibling.classList.toggle('hidden')">
-<span class="font-label-md text-label-md">Lightning Strikes</span>
-<span class="material-symbols-outlined text-outline" data-icon="expand_more">expand_more</span>
-</button>
-<div class="hidden p-stack-md bg-surface-container text-on-surface-variant font-body-md rounded-lg">
-                    Lightning strikes produce Ozone (O3), which creates the "clean" smell after a storm.
-                </div>
-</div>
-</section>
-<!-- Key Takeaway -->
-<section class="px-margin-mobile py-stack-lg">
-<div class="bg-[#eff6ff] border-l-4 border-primary p-stack-lg rounded-r-xl shadow-sm">
-<div class="flex items-start gap-4">
-<span class="material-symbols-outlined text-primary text-[32px]" data-icon="auto_awesome">auto_awesome</span>
-<div>
-<h4 class="font-headline-md text-headline-md text-primary mb-2">The Big Picture</h4>
-<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-                            Chemistry is everywhere, from the nuclear fusion in the distant stars to the complex biological reactions happening inside your own body right now. Understanding chemistry is understanding life itself.
-                        </p>
-</div>
-</div>
-</div>
-</section>
-<!-- Footer -->
-<footer class="w-full py-8 bg-surface-container-low border-t border-outline-variant mb-20">
-<div class="flex flex-col items-center gap-stack-sm w-full px-margin-mobile">
-<div class="flex items-center gap-2 mb-4">
-<span class="material-symbols-outlined text-primary" data-icon="school">school</span>
-<span class="font-headline-md text-headline-md text-primary">StudyLink</span>
-</div>
-<p class="font-caption text-caption text-on-surface-variant">© 2024 Educational Excellence</p>
-<div class="flex gap-4 mt-2">
-<a class="font-caption text-caption text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
-<a class="font-caption text-caption text-on-surface-variant hover:text-primary transition-colors" href="#">Help Center</a>
-<a class="font-caption text-caption text-on-surface-variant hover:text-primary transition-colors" href="#">Feedback</a>
-</div>
-</div>
-</footer>
 </main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-low dark:bg-surface-container-highest flex flex-col items-center gap-stack-md px-margin-mobile py-stack-lg mb-20 flat no shadows">
+<div class="font-label-md text-label-md font-bold text-primary dark:text-primary-fixed-dim">StudyLink</div>
+<div class="flex flex-wrap justify-center gap-stack-md">
+<a class="font-caption text-caption text-on-surface-variant dark:text-surface-variant hover:underline hover:text-primary dark:hover:text-primary-fixed-dim opacity-80 hover:opacity-100 transition-opacity" href="#">Privacy Policy</a>
+<a class="font-caption text-caption text-on-surface-variant dark:text-surface-variant hover:underline hover:text-primary dark:hover:text-primary-fixed-dim opacity-80 hover:opacity-100 transition-opacity" href="#">Terms of Service</a>
+<a class="font-caption text-caption text-on-surface-variant dark:text-surface-variant hover:underline hover:text-primary dark:hover:text-primary-fixed-dim opacity-80 hover:opacity-100 transition-opacity" href="#">Academic Integrity</a>
+<a class="font-caption text-caption text-on-surface-variant dark:text-surface-variant hover:underline hover:text-primary dark:hover:text-primary-fixed-dim opacity-80 hover:opacity-100 transition-opacity" href="#">Contact Us</a>
+</div>
+<p class="font-caption text-caption text-on-surface-variant dark:text-surface-variant mt-2">© 2024 StudyLink Educational Excellence</p>
+</footer>
 <!-- BottomNavBar -->
-<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-4 pb-safe bg-surface-container-lowest border-t border-outline-variant shadow-sm rounded-t-xl">
-<div class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-all rounded-full p-2 active-scale cursor-pointer">
-<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
-<span class="font-label-md text-label-md">Overview</span>
-</div>
-<div class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-all rounded-full p-2 active-scale cursor-pointer">
-<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
-<span class="font-label-md text-label-md">Resources</span>
-</div>
-<!-- Notes is Active -->
-<div class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-6 py-1 active-scale cursor-pointer">
-<span class="material-symbols-outlined" data-icon="edit_note" style="font-variation-settings: 'FILL' 1;">edit_note</span>
-<span class="font-label-md text-label-md">Notes</span>
-</div>
+<nav class="fixed bottom-0 w-full z-50 bg-surface dark:bg-on-background border-t border-outline-variant dark:border-outline flex justify-around items-center h-20 w-full pb-safe flat no shadows">
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-full px-4 py-1 active:scale-90 transition-transform" href="index.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:text-primary dark:hover:text-primary-fixed-dim active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-label-md text-label-md">Library</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:text-primary dark:hover:text-primary-fixed-dim active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">query_stats</span>
+<span class="font-label-md text-label-md">Progress</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:text-primary dark:hover:text-primary-fixed-dim active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
 </nav>
 <script>
-        // Simple micro-interaction for the contributor cards scroll
-        const scrollContainer = document.querySelector('.no-scrollbar');
-        let isDown = false;
-        let startX;
-        let scrollLeft;
-
-        scrollContainer.addEventListener('mousedown', (e) => {
-            isDown = true;
-            startX = e.pageX - scrollContainer.offsetLeft;
-            scrollLeft = scrollContainer.scrollLeft;
-        });
-        scrollContainer.addEventListener('mouseleave', () => {
-            isDown = false;
-        });
-        scrollContainer.addEventListener('mouseup', () => {
-            isDown = false;
-        });
-        scrollContainer.addEventListener('mousemove', (e) => {
-            if (!isDown) return;
-            e.preventDefault();
-            const x = e.pageX - scrollContainer.offsetLeft;
-            const walk = (x - startX) * 2;
-            scrollContainer.scrollLeft = scrollLeft - walk;
+        // Simple micro-interaction for cards
+        document.querySelectorAll('.bento-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                const icon = card.querySelector('.material-symbols-outlined');
+                icon.style.fontVariationSettings = "'FILL' 1";
+            });
+            card.addEventListener('mouseleave', () => {
+                const icon = card.querySelector('.material-symbols-outlined');
+                icon.style.fontVariationSettings = "'FILL' 0";
+            });
         });
     </script>
-
-
 </body></html>
